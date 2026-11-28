@@ -153,8 +153,8 @@ Ao longo das quatro sprints construímos um Digital Twin com QML integrado, desd
 
 # 9. Referências
 
-- Repositório do projeto (Sprints 3 e 4): pasta `projeto/` desta entrega; Sprint 1: https://github.com/joaopmd16/SP1-2026-1SEM-Quantica
-- Relatórios das Sprints 1 e 3: `Relatorio_Final_Sprint1_FORZY_QML.pdf` e `projeto/RELATORIO/Relatorio_Final_Sprint3_FORZY_QML.pdf`.
+- Código das Sprints 3 e 4: pasta `projeto/` deste repositório. Material da Sprint 1: pasta `sprint1/`.
+- Relatórios das Sprints 1 e 3: `sprint1/SPRINT1_FORZY_CQ_2TIAPY_Gertrudes/Relatorio_Final_Sprint1_FORZY_QML.pdf` e `projeto/RELATORIO/Relatorio_Final_Sprint3_FORZY_QML.pdf`.
 - Havlíček, V. et al. Supervised learning with quantum-enhanced feature spaces. *Nature*, 567, 209–212, 2019.
 - Schuld, M.; Petruccione, F. *Machine Learning with Quantum Computers*. 2. ed. Springer, 2021.
 - Qiskit Machine Learning – documentação (QSVC, VQC, FidelityQuantumKernel). https://qiskit-community.github.io/qiskit-machine-learning/

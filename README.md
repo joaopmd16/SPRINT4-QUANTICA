@@ -26,3 +26,14 @@ FIAP · Inteligência Artificial · 2º semestre de 2026
 | `Sprint4_Quantica_Apresentacao.pdf` | Slides da apresentação |
 | `projeto/` | Código das Sprints 3 e 4 (API, pipeline, dashboard, modelos e testes) |
 | `evidencias/` | Figuras e resultados dos testes |
+
+## Estrutura do repositório
+
+| Pasta / arquivo | Conteúdo |
+|---|---|
+| `Sprint4_Quantica_Documentacao_Final.pdf` | **Documentação final (entregável)** |
+| `Sprint4_Quantica_Apresentacao.pdf` | **Slides da apresentação final** |
+| `Resumo_Sprint4_quantica.pdf` | Resumo do que foi feito |
+| `projeto/` | Código das Sprints 3 e 4: API, pipeline híbrido, dashboard, modelos treinados e testes (`python -m pytest -q tests`) |
+| `sprint1/` | Material da Sprint 1 (POC): relatório, script Qiskit, dataset e resultados |
+| `evidencias/` | Figuras e resultados usados na documentação |

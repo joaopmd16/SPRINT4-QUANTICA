@@ -1,0 +1,11 @@
+cenario,amostras_treino,acuracia_classico,acuracia_qml
+anomalias,40,0.9167,0.9606
+manutencao,40,0.875,0.9167
+anomalias,80,0.9653,0.9676
+manutencao,80,0.9606,0.9398
+anomalias,120,0.9653,0.9722
+manutencao,120,0.9722,0.9583
+anomalias,160,0.9653,0.9745
+manutencao,160,0.9792,0.9606
+anomalias,200,0.9676,0.9769
+manutencao,200,0.9838,0.9653
